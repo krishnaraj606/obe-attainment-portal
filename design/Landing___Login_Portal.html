@@ -1,0 +1,402 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KGiSL OBE Portal — Course Evaluation &amp; Attainment</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eccb669bddd2aeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#924A31',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA182',
+        'light-on-secondary-container': '#78351E',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069DE',
+        'light-on-tertiary-container': '#ECF0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EED5CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E3',
+        'light-surface-container-high': '#FCE3DB',
+        'light-surface-container-highest': '#F7DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#3C2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#581E08',
+        'dark-secondary-container': '#75331C',
+        'dark-on-secondary-container': '#FA9E7F',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#0069DE',
+        'dark-on-tertiary-container': '#ECF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F7DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463631',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2A1C18',
+        'dark-surface-container-high': '#352722',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F7DDD6',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#F7DDD6',
+        'dark-inverse-on-surface': '#3C2D28',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.9px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'data-reveal': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'data-reveal': '80ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'data-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes barReveal {
+      from { transform: scaleX(0); opacity: 0.4; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+    @keyframes fadeSlideUp {
+      from { transform: translateY(12px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .animate-bar {
+      transform-origin: left center;
+      animation: barReveal 700ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .animate-enter {
+      animation: fadeSlideUp 500ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-bar, .animate-enter { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Institutional Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md">
+            <span data-design-text-token="mono-md">KG</span>
+          </div>
+          <div>
+            <p data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface">KGiSL Institute of Technology</p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">OBE Course Evaluation &amp; Attainment Portal</p>
+          </div>
+        </div>
+        <nav aria-label="Portal Navigation" class="flex items-center gap-gutter-lg">
+          <a href="#workflow" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Supported Formats</a>
+          <a href="#splitup" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">16+16+8 Splitup</a>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant">R2021 · AUC</span>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Split Hero & Login -->
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left Column: Editorial Hero + Animated OBE Preview -->
+      <section class="lg:col-span-7 flex flex-col gap-gutter-xl animate-enter">
+        <div class="flex flex-col gap-gutter-md">
+          <p data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">// NBA &amp; NAAC ATTAINMENT AUTOMATION</p>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">Course Evaluation &amp; CO Attainment, Automated.</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Upload your IA-I, IA-II, Lab Experiment, or Model Exam templates once. Generate single-workbook evaluation sheets and CO1–CO5 attainment reports in your exact institutional format.</p>
+        </div>
+
+        <!-- Animated Live Pipeline & Attainment Card -->
+        <article id="splitup" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-lg">
+          <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <p data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">// LIVE_ENGINE_PREVIEW</p>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">CS3492 · Database Management Systems</h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container">AUTO-SPLITUP ACTIVE</span>
+          </header>
+
+          <!-- Non-uniform 16+16+8 Splitup Example -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">INPUT_MARKS</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">33 / 40</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Assignment or Lab Score</span>
+            </div>
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">NON-UNIFORM SPLIT</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">14 + 12 + 7</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Part 1 (16) · Part 2 (16) · Part 3 (8)</span>
+            </div>
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">OUTPUT_WORKBOOK</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">2 Sheets</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Evaluation + CO Attainment</span>
+            </div>
+          </div>
+
+          <!-- Animated CO1-CO5 Attainment Bars -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-on-surface-variant uppercase">Direct + Indirect CO Attainment</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Target: 65.0%</span>
+            </div>
+            <div class="grid grid-cols-1 gap-gutter-sm">
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface w-10">CO1</span>
+                <div class="flex-1 h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full animate-bar" style="width: 82%;"></div>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums w-14 text-right">82.4%</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface w-10">CO2</span>
+                <div class="flex-1 h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full animate-bar" style="width: 76%; animation-delay: 120ms;"></div>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums w-14 text-right">76.1%</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface w-10">CO3</span>
+                <div class="flex-1 h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full animate-bar" style="width: 79%; animation-delay: 200ms;"></div>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums w-14 text-right">79.0%</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface w-10">CO4</span>
+                <div class="flex-1 h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-secondary rounded-full animate-bar" style="width: 71%; animation-delay: 280ms;"></div>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums w-14 text-right">71.5%</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface w-10">CO5</span>
+                <div class="flex-1 h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full animate-bar" style="width: 84%; animation-delay: 360ms;"></div>
+                </div>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums w-14 text-right">84.2%</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Supported Course Types Strip -->
+        <div id="workflow" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">THEORY</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IA-I &amp; IA-II Exam + Assignment (40) into single workbook + attainment.</p>
+          </div>
+          <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">LIT (INTEGRATED)</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IA-I question marks, lab experiments (100), and Model Practical evaluation.</p>
+          </div>
+          <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">LABORATORY</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Up to 20 experiments (PDF or Excel) split into Obs, Viva, Record &amp; Model.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Teacher & Admin Login Card -->
+      <aside class="lg:col-span-5 animate-enter" style="animation-delay: 120ms;">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">// PORTAL_ACCESS</p>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Sign in to your account</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Use the credentials assigned by your Department Admin.</p>
+          </header>
+
+          <!-- Role Switcher -->
+          <div role="tablist" aria-label="Login Role" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant">
+            <button type="button" role="tab" aria-selected="true" id="tab-teacher" onclick="selectRole(&#39;teacher&#39;)" class="py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg border border-light-outline-variant transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Teacher</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" id="tab-admin" onclick="selectRole(&#39;admin&#39;)" class="py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-lg hover:text-light-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Admin</span>
+            </button>
+          </div>
+
+          <form onsubmit="handleSignIn(event)" class="flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Username</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">person</span>
+                <input id="login-username" type="text" value="vivekanandan.v" placeholder="Enter username" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+              </div>
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Password</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+                <input id="login-password" type="password" value="kgkite2026" placeholder="Enter password" autocomplete="current-password" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-10 py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+                <button type="button" onclick="togglePassword()" aria-label="Toggle password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-on-surface">
+                  <span id="eye-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </label>
+
+            <div id="login-feedback" hidden class="rounded border border-light-outline-variant bg-success-container px-gutter-md py-gutter-sm text-on-success-container font-body text-body-sm">
+              Signed in as Teacher. Redirecting to Course Evaluation Workspace...
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change">
+              <span id="signin-btn-label" data-design-text-token="label-lg">Sign In as Teacher</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+
+          <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Managed via Institutional Excel Roster</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">v2.4</span>
+          </footer>
+        </article>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    let currentRole = 'teacher';
+    function selectRole(role) {
+      currentRole = role;
+      const tBtn = document.getElementById('tab-teacher');
+      const aBtn = document.getElementById('tab-admin');
+      const userField = document.getElementById('login-username');
+      const btnLabel = document.getElementById('signin-btn-label');
+      if (role === 'teacher') {
+        tBtn.setAttribute('aria-selected', 'true');
+        aBtn.setAttribute('aria-selected', 'false');
+        tBtn.className = 'py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg border border-light-outline-variant transition-colors duration-state-change';
+        aBtn.className = 'py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-lg hover:text-light-on-surface transition-colors duration-state-change';
+        userField.value = 'vivekanandan.v';
+        btnLabel.textContent = 'Sign In as Teacher';
+      } else {
+        aBtn.setAttribute('aria-selected', 'true');
+        tBtn.setAttribute('aria-selected', 'false');
+        aBtn.className = 'py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg border border-light-outline-variant transition-colors duration-state-change';
+        tBtn.className = 'py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-lg hover:text-light-on-surface transition-colors duration-state-change';
+        userField.value = 'iqac.admin';
+        btnLabel.textContent = 'Sign In as Admin';
+      }
+    }
+    function togglePassword() {
+      const pwd = document.getElementById('login-password');
+      const icon = document.getElementById('eye-icon');
+      if (pwd.type === 'password') {
+        pwd.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        pwd.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+    function handleSignIn(e) {
+      e.preventDefault();
+      const fb = document.getElementById('login-feedback');
+      fb.textContent = currentRole === 'teacher'
+        ? 'Authenticated as Faculty. Opening Course Evaluation Workspace...'
+        : 'Authenticated as Admin. Opening Admin Console & Audit Log...';
+      fb.hidden = false;
+    }
+  </script>
+
+
+</body></html>

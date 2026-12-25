@@ -1,0 +1,6 @@
+{
+  "name": "KGiSL OBE Portal",
+  "description": "Course Evaluation & CO Attainment automation portal with 16+16+8 non-uniform splitup, Excel workbook generation, faculty roster management, and audit archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

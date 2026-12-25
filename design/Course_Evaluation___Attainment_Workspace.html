@@ -1,0 +1,452 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Evaluation &amp; Attainment Workspace — KGiSL OBE Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3eccb669bddd2aeb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#924A31',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA182',
+        'light-on-secondary-container': '#78351E',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069DE',
+        'light-on-tertiary-container': '#ECF0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EED5CD',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E3',
+        'light-surface-container-high': '#FCE3DB',
+        'light-surface-container-highest': '#F7DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#3C2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#581E08',
+        'dark-secondary-container': '#75331C',
+        'dark-on-secondary-container': '#FA9E7F',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#0069DE',
+        'dark-on-tertiary-container': '#ECF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F7DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463631',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2A1C18',
+        'dark-surface-container-high': '#352722',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F7DDD6',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#F7DDD6',
+        'dark-inverse-on-surface': '#3C2D28',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.9px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'data-reveal': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'data-reveal': '80ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'data-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+    <!-- Shared App Shell Header -->
+    <header class="border-b border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-md">
+            <span data-design-text-token="mono-md">KG</span>
+          </div>
+          <div>
+            <p data-design-text-token="label-lg" class="font-headline text-label-lg text-light-on-surface">KGiSL OBE Portal</p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Course Evaluation &amp; Attainment</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low text-light-primary border border-light-outline-variant">FACULTY: vivekanandan.v</span>
+          <button data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" type="button" class="inline-flex items-center gap-gutter-xs text-light-primary underline underline-offset-4 font-body text-label-lg hover:text-light-primary-container">
+            <span data-design-text-token="label-lg">Sign Out</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left 8 Columns: Configuration & Upload Slots -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+        <!-- Section 01: Course Configuration -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-lg">
+          <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <p data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">// 01. COURSE_CONFIGURATION</p>
+              <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Select Course Type &amp; Academic Metadata</h1>
+            </div>
+          </header>
+
+          <!-- Course Type Selector -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Course Type</span>
+            <div role="tablist" aria-label="Course Type" class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" role="tab" id="type-theory" aria-selected="true" onclick="switchCourseType(&#39;theory&#39;)" class="py-gutter-sm px-gutter-md rounded border border-light-primary bg-light-surface-container-low text-light-primary font-body text-label-lg text-left flex items-center justify-between transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Theory</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">menu_book</span>
+              </button>
+              <button type="button" role="tab" id="type-lit" aria-selected="false" onclick="switchCourseType(&#39;lit&#39;)" class="py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-body text-label-lg text-left flex items-center justify-between hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">LIT (Integrated)</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">science</span>
+              </button>
+              <button type="button" role="tab" id="type-lab" aria-selected="false" onclick="switchCourseType(&#39;lab&#39;)" class="py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-body text-label-lg text-left flex items-center justify-between hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Lab</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">biotech</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Course Code, Batch, Semester -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Course Code</span>
+              <input id="course-code" type="text" value="CS3492" placeholder="e.g. CS3492" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label data-component-id="input-field-select" data-component-type="input-field" data-component-variant="select" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Batch</span>
+              <select id="batch-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option>2021-2025</option>
+                <option selected>2022-2026</option>
+                <option>2023-2027</option>
+                <option>2024-2028</option>
+                <option>2025-2029</option>
+                <option>2026-2030</option>
+                <option>2027-2031</option>
+              </select>
+            </label>
+
+            <label data-component-id="input-field-select" data-component-type="input-field" data-component-variant="select" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Semester</span>
+              <select id="semester-select" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+                <option>Semester 3</option>
+                <option selected>Semester 4</option>
+                <option>Semester 5</option>
+                <option>Semester 6</option>
+                <option>Semester 7</option>
+                <option>Semester 8</option>
+              </select>
+            </label>
+          </div>
+        </article>
+
+        <!-- Section 02: Marks & Survey Uploads -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-lg">
+          <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <p data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">// 02. TEMPLATE_UPLOADS</p>
+              <h2 id="upload-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Theory Course Templates (Fixed Format)</h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">16+16+8 NON-UNIFORM SPLITUP</span>
+          </header>
+
+          <!-- Theory Upload Grid -->
+          <div id="uploads-theory" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <button type="button" onclick="markUploaded(this, &#39;IA1_Exam_CS3492.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">IA-I Question-Wise Marks</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Excel template (.xlsx) · Uploaded: IA1_Exam_CS3492.xlsx</p>
+              </div>
+              <span class="material-symbols-outlined text-success text-[20px]" aria-hidden="true">check_circle</span>
+            </button>
+
+            <button type="button" onclick="markUploaded(this, &#39;IA1_Assign_40_CS3492.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">IA-I Assignment Marks (out of 40)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Splits non-uniformly to 16 + 16 + 8</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+
+            <button type="button" onclick="markUploaded(this, &#39;IA2_Exam_CS3492.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">IA-II Question-Wise Marks</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Excel template (.xlsx) · Click to attach</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+
+            <button type="button" onclick="markUploaded(this, &#39;IA2_Assign_40_CS3492.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">IA-II Assignment Marks (out of 40)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Splits non-uniformly to 16 + 16 + 8</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+          </div>
+
+          <!-- LIT Upload Grid (Hidden by default) -->
+          <div id="uploads-lit" hidden class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <button type="button" onclick="markUploaded(this, &#39;LIT_IA1_Marks.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">IA-I Question-Wise Marks</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fixed LIT IA-I template (.xlsx)</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+            <button type="button" onclick="markUploaded(this, &#39;LIT_Lab_Experiments_100.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Lab Experiment Marks (out of 100)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Auto-splits to 16 + 16 + 8</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+            <button type="button" onclick="markUploaded(this, &#39;LIT_Model_Practical_100.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary flex items-start justify-between gap-gutter-sm md:col-span-2">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Model Practical Exam Marks (out of 100)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Generates combined IA-I &amp; Model Practical Evaluation Workbook</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+          </div>
+
+          <!-- Lab Upload Grid (Hidden by default) -->
+          <div id="uploads-lab" hidden class="grid grid-cols-1 gap-gutter-md">
+            <button type="button" onclick="markUploaded(this, &#39;Lab_Experiments_12_Marks.pdf&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Lab Experiment Marks (3 to 20 Experiments · out of 100)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Upload PDF or Excel (.pdf / .xlsx) — splits into Obs/Viva, Record, Mini Project &amp; Model</p>
+              </div>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">upload_file</span>
+            </button>
+          </div>
+
+          <!-- Common Uploads for All Course Types -->
+          <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <button type="button" onclick="markUploaded(this, &#39;Course_End_Survey_CS3492.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Course End Survey</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Indirect attainment (.xlsx)</p>
+              </div>
+              <span class="material-symbols-outlined text-success text-[20px]" aria-hidden="true">check_circle</span>
+            </button>
+            <button type="button" onclick="markUploaded(this, &#39;End_Sem_Result_CS3492.xlsx&#39;)" class="text-left rounded border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md hover:border-light-primary transition-colors duration-state-change flex items-start justify-between gap-gutter-sm">
+              <div>
+                <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">End Semester Result</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">University grade sheet (.xlsx / .pdf)</p>
+              </div>
+              <span class="material-symbols-outlined text-success text-[20px]" aria-hidden="true">check_circle</span>
+            </button>
+          </div>
+
+          <!-- Single Generate Action -->
+          <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Generates both Evaluation &amp; Attainment workbooks simultaneously.</span>
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="generateWorkbooks()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bolt</span>
+              <span data-design-text-token="label-lg">Generate Evaluation &amp; Attainment Sheets</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+
+      <!-- Right 4 Columns: Generated Workbooks & Downloads -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <p data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase">// 03. OUTPUT_WORKBOOKS</p>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Ready for Download</h2>
+            </div>
+            <span id="status-badge" data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-success-container text-on-success-container">GENERATED</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-md">
+            <!-- Workbook 1 -->
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Course Evaluation Sheet</p>
+                  <p id="eval-filename" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CS3492_IA1_IA2_Eval.xlsx</p>
+                </div>
+                <span class="material-symbols-outlined text-success text-[20px]" aria-hidden="true">table_view</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Single workbook with IA-I &amp; IA-II sheets and non-uniform 16+16+8 splitup.</p>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span data-design-text-token="label-lg">Download Evaluation Sheet</span>
+              </button>
+            </div>
+
+            <!-- Workbook 2 -->
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Course Attainment Sheet</p>
+                  <p id="attain-filename" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">CS3492_CO_Attainment.xlsx</p>
+                </div>
+                <span class="material-symbols-outlined text-success text-[20px]" aria-hidden="true">analytics</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CO1–CO5 direct + indirect attainment with End Sem &amp; Survey totals.</p>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+                <span data-design-text-token="label-lg">Download Attainment Sheet</span>
+              </button>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">64 Students Processed</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-success tabular-nums">Avg CO: 78.6%</span>
+          </footer>
+        </article>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    function switchCourseType(type) {
+      const types = ['theory', 'lit', 'lab'];
+      const headings = {
+        theory: 'Theory Course Templates (Fixed Format)',
+        lit: 'Lab Integrated Theory (LIT) Templates',
+        lab: 'Laboratory Course Templates (3–20 Experiments)'
+      };
+      types.forEach(t => {
+        const btn = document.getElementById('type-' + t);
+        const panel = document.getElementById('uploads-' + t);
+        if (t === type) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'py-gutter-sm px-gutter-md rounded border border-light-primary bg-light-surface-container-low text-light-primary font-body text-label-lg text-left flex items-center justify-between transition-colors duration-state-change';
+          panel.hidden = false;
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'py-gutter-sm px-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-body text-label-lg text-left flex items-center justify-between hover:bg-light-surface-container-low transition-colors duration-state-change';
+          panel.hidden = true;
+        }
+      });
+      document.getElementById('upload-heading').textContent = headings[type];
+    }
+    function markUploaded(btn, filename) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      icon.textContent = 'check_circle';
+      icon.classList.remove('text-light-primary');
+      icon.classList.add('text-success');
+      const sub = btn.querySelectorAll('p')[1];
+      sub.textContent = 'Attached: ' + filename;
+    }
+    function generateWorkbooks() {
+      const code = (document.getElementById('course-code').value || 'CS3492').trim().toUpperCase();
+      document.getElementById('eval-filename').textContent = code + '_Evaluation_Sheet.xlsx';
+      document.getElementById('attain-filename').textContent = code + '_Attainment_Sheet.xlsx';
+      const badge = document.getElementById('status-badge');
+      badge.textContent = 'UPDATED NOW';
+    }
+  </script>
+
+
+</body></html>
